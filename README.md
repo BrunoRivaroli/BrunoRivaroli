@@ -1,7 +1,7 @@
 <h1>Olá, me chamo Bruno Rivaroli 👋</h1>
 
-<p>Atualmente estou cursando <b>Desenvolvimento Full Stack** no DevClub</b>, onde já passei pelos módulos de HTML e CSS e estou avançando em JavaScript. Cada dia é uma nova oportunidade de aprender e evoluir.</p>
-<p>Meu objetivo é conseguir minha **primeira oportunidade como desenvolvedor**, onde eu possa crescer, contribuir e continuar aprendendo na prática.</p>
+<p>Atualmente estou cursando <b>Desenvolvimento Full Stack no DevClub</b>, onde já passei pelos módulos de HTML e CSS e estou avançando em JavaScript. Cada dia é uma nova oportunidade de aprender e evoluir.</p>
+<p>Meu objetivo é conseguir minha primeira oportunidade como desenvolvedor**, onde eu possa crescer, contribuir e continuar aprendendo na prática.</p>
 <p>Após 8 anos coordenando projetos de dados e informações gerenciais, decidi reinventar minha carreira e mergulhar no desenvolvimento de software. Essa jornada me proporcionou habilidades valiosas em planejamento, comunicação e resolução de problemas, que aplico para entregar códigos robustos e escaláveis.</p>
 
 ## 📚 Minha jornada de aprendizado
